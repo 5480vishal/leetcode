@@ -4,6 +4,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/5480vishal/leetcode/tree/master/0383-ransom-note) |
 ## String
 |  |
@@ -12,6 +13,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/5480vishal/leetcode/tree/master/0383-ransom-note) |
 ## Binary Search
 |  |
@@ -25,10 +27,23 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/5480vishal/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/5480vishal/leetcode/tree/master/0283-move-zeroes) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/5480vishal/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/5480vishal/leetcode/tree/master/0283-move-zeroes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
