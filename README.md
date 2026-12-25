@@ -21,4 +21,12 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/5480vishal/leetcode/tree/master/0278-first-bad-version) |
+## Array
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/5480vishal/leetcode/tree/master/0283-move-zeroes) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/5480vishal/leetcode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
