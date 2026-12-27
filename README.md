@@ -28,6 +28,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/5480vishal/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/5480vishal/leetcode/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/5480vishal/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/5480vishal/leetcode/tree/master/0283-move-zeroes) |
@@ -36,6 +37,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/5480vishal/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/5480vishal/leetcode/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/5480vishal/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/5480vishal/leetcode/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/5480vishal/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -46,6 +48,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/5480vishal/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -55,4 +58,12 @@
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/5480vishal/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/5480vishal/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/5480vishal/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
