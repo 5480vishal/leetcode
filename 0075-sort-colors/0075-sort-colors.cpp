@@ -2,18 +2,19 @@ class Solution {
 public:
     void sortColors(vector<int>& nums) {
         int n=nums.size();
-        vector<int> v(3,0);
-        for(auto it:nums){
-            v[it]++;
+       int low=0,mid=0,high=n-1;
+       while(mid<=high){
+        if(nums[mid]==0){
+            swap(nums[low],nums[mid]);
+            low++;
+            mid++;
         }
-    for(int i=0;i<v[0];i++){
-        nums[i]=0;
-    }
-     for(int i=v[0];i<v[0]+v[1];i++){
-        nums[i]=1;
-    }
-     for(int i=v[0]+v[1];i<n;i++){
-        nums[i]=2;
-    }
+            else if(nums[mid]==1)mid++;
+            else{
+                swap(nums[mid],nums[high]);
+                high--;
+            }
+        //dutch national flag algo 
+       }
     }
 };
