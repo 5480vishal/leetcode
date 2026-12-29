@@ -6,6 +6,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/5480vishal/leetcode/tree/master/0383-ransom-note) |
+| [0560-subarray-sum-equals-k](https://github.com/5480vishal/leetcode/tree/master/0560-subarray-sum-equals-k) |
 ## String
 |  |
 | ------- |
@@ -33,6 +34,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/5480vishal/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/5480vishal/leetcode/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/5480vishal/leetcode/tree/master/0283-move-zeroes) |
+| [0560-subarray-sum-equals-k](https://github.com/5480vishal/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/5480vishal/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Two Pointers
 |  |
@@ -72,4 +74,8 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/5480vishal/leetcode/tree/master/0053-maximum-subarray) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/5480vishal/leetcode/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
